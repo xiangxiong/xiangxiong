@@ -27,6 +27,19 @@ Here are some websites I’ve built, from holiday games you can play with friend
 | [NewYear.games](https://newyear.games/) | 请朋友把新年祝福藏进 12 颗虚拟葡萄，跨年午夜随着钟声一颗颗揭晓。<br>Ask friends to hide wishes in 12 virtual grapes, then reveal one with each chime at midnight. |
 | [ClipToAudio](https://www.turnmp4tomp3.com/) | 在浏览器里把 MP4 视频转成 MP3，文件全程在本机处理。<br>Convert MP4 videos to MP3 locally in your browser. |
 | [FramePop](https://hittheroaddude.tech/) | 从一张人像照片出发，选个风格，用 AI 做成一段视频。<br>Start with a portrait, pick a look, and turn it into a video with AI. |
+
+## SEO & GEO 实践 / SEO & GEO in Practice
+**SEO · 用搜索意图决定页面结构**
+
+我先判断用户想完成什么，再决定页面怎么组织。对「MP4 转 MP3」这类任务型查询，我让 ClipToAudio 的页面标题、主标题和首屏操作都指向转换，用户打开页面就能开始。对「有哪些圣诞主题 NES 游戏」这类信息型查询，我把可在线玩的游戏、游玩入口和新卡带资讯组织在同一页，方便读者查找和比较。
+
+I map search intent to page structure. For action-oriented queries like “convert MP4 to MP3,” I align ClipToAudio’s page title, main heading, and primary action so visitors can start converting right away. For informational queries, NES Christmas Games brings together playable titles, links to play them, and new cartridge releases on one page.
+
+**GEO · 让答案脱离页面也能读懂**
+
+我在 AI Fruit 上实践生成式引擎优化（GEO）。我用教程解释生成流程，用示例展示输入和效果，再用 FAQ 回答支持哪些素材、如何下载 MP4、能否控制台词和口型等具体问题。每条答案都保留必要的条件和限制，让 AI 搜索在提取或引用时，也能带上准确的上下文。
+
+On AI Fruit, I apply generative engine optimization (GEO) by using guides for the workflow, examples for inputs and outputs, and FAQs for specific questions about supported inputs, MP4 downloads, dialogue, and lip sync. I keep relevant conditions and limitations with each answer so it can be understood when retrieved or quoted on its own.
 ## 最近更新
 
 以下是最近更新的 5 篇文章:
