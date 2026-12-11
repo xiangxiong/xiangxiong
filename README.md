@@ -29,17 +29,23 @@ Here are some websites I’ve built, from holiday games you can play with friend
 
 
 ## SEO & GEO 实践 / SEO & GEO in Practice
-**SEO · 用搜索意图决定页面结构**
 
-我先判断用户想完成什么，再决定页面怎么组织。对「MP4 转 MP3」这类任务型查询，我让 ClipToAudio 的页面标题、主标题和首屏操作都指向转换，用户打开页面就能开始。对「有哪些圣诞主题 NES 游戏」这类信息型查询，我把可在线玩的游戏、游玩入口和新卡带资讯组织在同一页，方便读者查找和比较。
+### [FPV Supply Co.](https://fpvsupplyco.com/) · 海外 FPV 电商独立站 / FPV E-commerce
 
-I map search intent to page structure. For action-oriented queries like “convert MP4 to MP3,” I align ClipToAudio’s page title, main heading, and primary action so visitors can start converting right away. For informational queries, NES Christmas Games brings together playable titles, links to play them, and new cartridge releases on one page.
+**SEO · 让搜索意图对应合适的页面 / Matching Search Intent to Page Type**
 
-**GEO · 让答案脱离页面也能读懂**
+我按配件零售、批量采购和整机定制三种需求组织站点。对「brushless FPV motors」和「carbon fiber FPV frames」这类类目搜索，用商品分类页承接，方便买家比较型号和价格。对批量报价和整机定制需求，首页先交代供货与服务范围，再引导买家提交询盘。
 
-我在 AI Fruit 上实践生成式引擎优化（GEO）。我用教程解释生成流程，用示例展示输入和效果，再用 FAQ 回答支持哪些素材、如何下载 MP4、能否控制台词和口型等具体问题。每条答案都保留必要的条件和限制，让 AI 搜索在提取或引用时，也能带上准确的上下文。
+I organize the site around three buying needs: individual parts, bulk orders, and custom builds. I use collection pages to match category searches such as “brushless FPV motors” and “carbon fiber FPV frames” and help buyers compare products and prices. For wholesale and custom builds, the homepage explains what the business offers and directs buyers to the inquiry page.
 
-On AI Fruit, I apply generative engine optimization (GEO) by using guides for the workflow, examples for inputs and outputs, and FAQs for specific questions about supported inputs, MP4 downloads, dialogue, and lip sync. I keep relevant conditions and limitations with each answer so it can be understood when retrieved or quoted on its own.
+**GEO · 把采购问题写成可独立引用的答案 / Writing Answers That Stand on Their Own**
+
+我把采购前的具体问题写进对应页面。以无刷电机分类页为例，选型说明写清需要比较的规格，批量采购说明列出询盘时要提供的项目参数和采购数量。每段都保留适用条件和下一步，方便买家核对，也便于 AI 搜索提取时保留必要的上下文。
+
+I answer specific buyer questions on the pages where they come up. The brushless motor collection explains which specifications to compare and what project details and quantities to include in a wholesale inquiry. I keep the relevant conditions and next step together so each answer still makes sense when an AI search engine retrieves it on its own.
+
+[无刷电机分类 / Motor collection](https://fpvsupplyco.com/collections/brushless-fpv-motors) · [采购询盘 / Inquiries](https://fpvsupplyco.com/pages/contact)
+
 ## 最近更新
 
 以下是最近更新的 5 篇文章:
