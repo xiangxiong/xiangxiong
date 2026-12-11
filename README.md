@@ -1,6 +1,6 @@
 
 ## 关于我
-您好，我是shawn。我拥有 10+开发经验, 4年前端开发, 7年+后端开发, 全栈开发, 目前重点研究 AI 应用开发. 曾供职于众安保险、58 同城等公司.
+您好，我是shawn。我拥有 10+开发经验, 4年前端开发, 7年+后端开发, 全栈开发. 曾供职于众安保险、58 同城等公司.
 
 ## 技能
 - 前端开发：React、Vue、Angular、TypeScript、JavaScript、HTML、CSS
@@ -8,7 +8,7 @@
 - 数据库：MySQL、PostgreSQL、MongoDB、Milvus
 - 云服务：Alibaba Cloud、AWS.
 - AI：Langchain、LangGraph.
-- 其他：Git、Docker、Kubernetes、CI/CD
+- 其他：Git、Docker、Kubernetes、CI/CD、SEO、GEO
 
 
 ## 我做的网站 / What I’ve Built
