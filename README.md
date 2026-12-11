@@ -19,14 +19,14 @@ Here are some websites I’ve built, from holiday games you can play with friend
 
 | 项目 / Project | 简介 / What it does |
 | --- | --- |
-| [AI Fruit Video Generator](https://aifruitvideos.net/) | 输入文字或上传图片，用 AI 生成会说话的水果短片。<br>Turn
- a text prompt or an image into a short AI video starring talking fruit. |
+| [AI Fruit Video Generator](https://aifruitvideos.net/) | 输入文字或上传图片，用 AI 生成会说话的水果短片。<br>Turn a text prompt or an image into a short AI video starring talking fruit. |
 | [Christmas PFP](https://christmaspfp.app/) | 用 AI 制作圣诞头像、把几张自拍合成一张全家福，或把圣诞老人加进照片里。<br>Make a Christmas profile picture, combine selfies into a family portrait, or add Santa to a photo with AI. |
 | [NES Christmas Games](https://neschristmas.com/) | 找到可以在浏览器里玩的圣诞主题 NES 游戏，也能了解新发行的实体卡带。<br>Find Christmas-themed NES games you can play in your browser and read about new cartridge releases. |
 | [Advent With Friends](https://adventwithfriends.team/) | 创建一份圣诞倒数日历，让朋友把留言藏在 24 扇小门后，每天打开一扇。<br>Share an Advent calendar so friends can hide notes behind 24 doors, then open one each day. |
 | [NewYear.games](https://newyear.games/) | 请朋友把新年祝福藏进 12 颗虚拟葡萄，跨年午夜随着钟声一颗颗揭晓。<br>Ask friends to hide wishes in 12 virtual grapes, then reveal one with each chime at midnight. |
 | [ClipToAudio](https://www.turnmp4tomp3.com/) | 在浏览器里把 MP4 视频转成 MP3，文件全程在本机处理。<br>Convert MP4 videos to MP3 locally in your browser. |
 | [FramePop](https://hittheroaddude.tech/) | 从一张人像照片出发，选个风格，用 AI 做成一段视频。<br>Start with a portrait, pick a look, and turn it into a video with AI. |
+| [FPV Supply Co.](https://fpvsupplyco.com/) | 面向 FPV 玩家和企业采购方的电商独立站，提供无人机配件和套件，支持批量采购及整机定制询盘。<br>An e-commerce site for FPV pilots and businesses to shop for drone parts and kits and request quotes for wholesale orders or custom builds. |
 
 ## SEO & GEO 实践 / SEO & GEO in Practice
 **SEO · 用搜索意图决定页面结构**
