@@ -26,7 +26,6 @@ Here are some websites I’ve built, from holiday games you can play with friend
 | [Advent With Friends](https://adventwithfriends.team/) | 创建一份圣诞倒数日历，让朋友把留言藏在 24 扇小门后，每天打开一扇。<br>Share an Advent calendar so friends can hide notes behind 24 doors, then open one each day. |
 | [NewYear.games](https://newyear.games/) | 请朋友把新年祝福藏进 12 颗虚拟葡萄，跨年午夜随着钟声一颗颗揭晓。<br>Ask friends to hide wishes in 12 virtual grapes, then reveal one with each chime at midnight. |
 | [ClipToAudio](https://www.turnmp4tomp3.com/) | 在浏览器里把 MP4 视频转成 MP3，文件全程在本机处理。<br>Convert MP4 videos to MP3 locally in your browser. |
-| [FramePop](https://hittheroaddude.tech/) | 从一张人像照片出发，选个风格，用 AI 做成一段视频。<br>Start with a portrait, pick a look, and turn it into a video with AI. |
 
 
 ## SEO & GEO 实践 / SEO & GEO in Practice
