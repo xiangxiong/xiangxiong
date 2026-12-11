@@ -17,19 +17,19 @@ Full-stack developer with over 10 years of software development experience, incl
 
 ## 项目作品 / Projects
 
-以下为本人独立开发并上线运营的网站，涵盖节日互动游戏、图像生成、视频制作与音频提取等方向。
+以下为本人独立开发并上线运营的网站，涵盖节日互动游戏、工业独立站、AI图像生成、AI视频制作与音频提取等方向。
 
 The following websites are designed, developed and operated independently, covering holiday interactive games, image generation, video production and audio extraction.
 
-| 项目 / Project | 简介 / Description |
-| --- | --- |
-| [FPV Supply Co.](https://fpvsupplyco.com/) | 面向 FPV 玩家与企业采购方的电商独立站，提供无人机配件及整机套件，支持批量采购与定制方案询盘。<br>An e-commerce site where FPV pilots and businesses can purchase drone parts and kits and request quotes for wholesale orders or custom builds. |
-| [AI Fruit Video Generator](https://aifruitvideos.net/) | 基于 AI 的视频创作工作流，支持从故事文本到成片的一站式生成。<br>An AI-powered video creation workflow that generates a finished video directly from story text. |
-| [Christmas PFP](https://christmaspfp.app/) | 基于 AI 的头像与照片生成工具，可将自拍合成为家庭合照，或将圣诞老人添加到照片中。<br>An AI tool for generating profile pictures and photos, including turning selfies into a family portrait or adding Santa to a photo. |
-| [NES Christmas Games](https://neschristmas.com/) | 提供可直接在浏览器中游玩的圣诞主题 NES 游戏，并介绍新发行的实体卡带。<br>Play Christmas-themed NES games in your browser and learn about newly released physical cartridges. |
-| [Advent With Friends](https://adventwithfriends.team/) | 创建圣诞倒数日历，朋友可将留言藏于 24 扇小门之后，每日开启一扇。<br>Create an Advent calendar where friends hide notes behind 24 doors, opened one per day. |
-| [NewYear.games](https://newyear.games/) | 邀请朋友将新年祝福藏入 12 颗虚拟葡萄，于跨年午夜随钟声逐颗揭晓。<br>Invite friends to hide wishes in 12 virtual grapes, revealed one by one with each chime at midnight. |
-| [ClipToAudio](https://www.turnmp4tomp3.com/) | 在浏览器中将 MP4 视频转换为 MP3 音频，文件全程在本机处理。<br>Convert MP4 videos to MP3 audio in the browser, with all processing performed locally. |
+| 项目 / Project                                           | 简介 / Description                                                                                                                                                                                |
+| ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [FPV Supply Co.](https://fpvsupplyco.com/)             | 面向 FPV 玩家与企业采购方的电商独立站，提供无人机配件及整机套件，支持批量采购与定制方案询盘。An e-commerce site where FPV pilots and businesses can purchase drone parts and kits and request quotes for wholesale orders or custom builds. |
+| [AI Fruit Video Generator](https://aifruitvideos.net/) | 基于 AI 的视频创作工作流，支持从故事文本到成片的一站式生成。An AI-powered video creation workflow that generates a finished video directly from story text.                                                                 |
+| [Christmas PFP](https://christmaspfp.app/)             | 基于 AI 的头像与照片生成工具，可将自拍合成为家庭合照，或将圣诞老人添加到照片中。An AI tool for generating profile pictures and photos, including turning selfies into a family portrait or adding Santa to a photo.                   |
+| [NES Christmas Games](https://neschristmas.com/)       | 提供可直接在浏览器中游玩的圣诞主题 NES 游戏，并介绍新发行的实体卡带。Play Christmas-themed NES games in your browser and learn about newly released physical cartridges.                                                        |
+| [Advent With Friends](https://adventwithfriends.team/) | 创建圣诞倒数日历，朋友可将留言藏于 24 扇小门之后，每日开启一扇。Create an Advent calendar where friends hide notes behind 24 doors, opened one per day.                                                                       |
+| [NewYear.games](https://newyear.games/)                | 邀请朋友将新年祝福藏入 12 颗虚拟葡萄，于跨年午夜随钟声逐颗揭晓。Invite friends to hide wishes in 12 virtual grapes, revealed one by one with each chime at midnight.                                                          |
+| [ClipToAudio](https://www.turnmp4tomp3.com/)           | 在浏览器中将 MP4 视频转换为 MP3 音频，文件全程在本机处理。Convert MP4 videos to MP3 audio in the browser, with all processing performed locally.                                                                        |
 
 ## SEO 与 GEO 实践 / SEO & GEO in Practice
 
@@ -59,3 +59,4 @@ Specific buyer questions are answered on the pages where they arise. The brushle
 - [LangGraph 循环状态机代码分析](https://github.com/xiangxiong/AIBlog/blob/main/langchain/LangCraph/LangGraph%E5%BE%AA%E7%8E%AF%E7%8A%B6%E6%80%81%E6%9C%BA%E5%88%86%E6%9E%90.md)
 - [基于 LangGraph 的自反思 RAG 解析](https://github.com/xiangxiong/AIBlog/blob/main/langchain/LangCraph/%E8%87%AA%E5%8F%8D%E6%80%9DRAG%E8%A7%A3%E6%9E%90.md)
 - [从 0 到 1 实现 Agentic AI 反思模式：让 LLM 自动画图并自我改进](https://github.com/xiangxiong/AIBlog/blob/main/langchain/AgenticAI/AgenticAI%E5%9B%BE%E8%A1%A8%E5%8F%8D%E6%80%9DWorkflow%E5%AE%9E%E6%88%98.md)
+
